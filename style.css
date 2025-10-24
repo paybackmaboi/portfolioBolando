@@ -1,0 +1,42 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc; /* slate-50 */
+    color: #0f172a; /* slate-900 */
+}
+
+/* Gradient text effect */
+.gradient-text {
+    background: linear-gradient(to right, #4f46e5, #7c3aed);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+}
+
+/* Fade transition for the gallery */
+.gallery-image {
+    transition: opacity 0.7s ease-in-out;
+}
+
+/* Scroll-in animation */
+.section-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.section-animate.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Button hover effect */
+.btn-primary {
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px 0 rgba(79, 70, 229, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px 0 rgba(79, 70, 229, 0.5);
+}
